@@ -1,13 +1,13 @@
 {
   "files": {
     "main.css": "/transportapp_website/static/css/main.5a478a6b.css",
-    "main.js": "/transportapp_website/static/js/main.ce575734.js",
+    "main.js": "/transportapp_website/static/js/main.d32081ec.js",
     "index.html": "/transportapp_website/index.html",
     "main.5a478a6b.css.map": "/transportapp_website/static/css/main.5a478a6b.css.map",
-    "main.ce575734.js.map": "/transportapp_website/static/js/main.ce575734.js.map"
+    "main.d32081ec.js.map": "/transportapp_website/static/js/main.d32081ec.js.map"
   },
   "entrypoints": [
     "static/css/main.5a478a6b.css",
-    "static/js/main.ce575734.js"
+    "static/js/main.d32081ec.js"
   ]
 }
