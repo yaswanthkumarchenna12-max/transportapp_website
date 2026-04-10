@@ -1,0 +1,20 @@
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  transition: background 0.3s, color 0.3s;
+}
+
+.app.dark {
+  background-color: #1a1a2e;
+  color: #eee;
+}
+
+.app.light {
+  background-color: #f0f4f8;
+  color: #333;
+}
+
+.main-content {
+  flex: 1;
+}
